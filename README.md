@@ -1,10 +1,10 @@
-# 🧠 Deep Learning
+#  Deep Learning
 
 A collection of my Deep Learning learning journey, implementations, experiments, and Jupyter Notebooks covering fundamental concepts to advanced neural network architectures.
 
 This repository contains hands-on implementations and explorations of various Deep Learning techniques using Python and popular machine learning frameworks.
 
-## 📚 Topics Covered
+##  Topics Covered
 
 The repository covers the following topics:
 
@@ -59,7 +59,7 @@ The repository covers the following topics:
 - Model Optimization
 - Deep Learning Applications
 
-## 🛠️ Tech Stack & Tools
+##  Tech Stack & Tools
 
 - **Language:** Python
 - **Frameworks:** TensorFlow, Keras, PyTorch
@@ -67,7 +67,7 @@ The repository covers the following topics:
 - **Environment:** Jupyter Notebook, Google Colab, VS Code
 - **Version Control:** Git & GitHub
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 Deep-Learning/
@@ -104,7 +104,7 @@ Deep-Learning/
 
 *The repository structure will evolve as more concepts and implementations are added.*
 
-## 🎯 Objectives
+##  Objectives
 
 - Build a strong foundation in Deep Learning.
 - Understand the working principles of different neural network architectures.
@@ -112,14 +112,14 @@ Deep-Learning/
 - Explore applications of Deep Learning in Computer Vision, NLP, and sequential data.
 - Maintain a structured collection of experiments and implementations.
 
-## 🚀 Progress
+##  Progress
 
 This is an ongoing learning repository. New notebooks, implementations, experiments, and concepts will be added as I continue exploring the field of Deep Learning.
 
-## 🤝 Contributions
+##  Contributions
 
 Suggestions, discussions, and improvements are always welcome!
 
 ---
 
-**Learning, Implementing, and Exploring Deep Learning — One Notebook at a Time.**
+**Learning, Implementing, and Exploring Deep Learning - One Notebook at a Time.**
